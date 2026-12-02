@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<yandexsearch version="1.0"><request><query>ski resorts kazakhstan</query><page>0</page></request>
+<response date="20261202T080000"><reqid>req_test</reqid><found priority="all">2</found>
+<results><grouping attr="d" mode="deep" groups-on-page="10" docs-in-group="1" curcateg="-1">
+<page first="1" last="2">0</page>
+<group><categ attr="d" name="travel.example" /><doccount>1</doccount><relevance priority="all" />
+<doc><url>https://travel.example/shymbulak</url><domain>travel.example</domain>
+<title><hlword>Ski</hlword> resorts of Almaty &amp; Shymbulak</title><modtime>20261120T000000</modtime>
+<passages><passage>Shymbulak sits at 2,260 m.</passage></passages></doc></group>
+<group><categ attr="d" name="forum.example" /><doccount>1</doccount><relevance priority="all" />
+<doc><url>https://forum.example/t/7</url><domain>forum.example</domain><title></title><passages /></doc></group>
+</grouping></results></response></yandexsearch>

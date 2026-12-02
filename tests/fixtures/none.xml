@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<yandexsearch version="1.0"><request><query>nothing at all</query><page>0</page></request>
+<response date="20261202T080000"><error code="15">Sorry, there are no results for this search</error>
+<reqid>req_none</reqid><found priority="all">0</found><results><grouping attr="d" mode="deep">
+<page first="1" last="0">0</page></grouping></results></response></yandexsearch>
